@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SyncBay FAQ &amp; Guide — Android Google Drive Folder Auto-Sync</title>
+  <meta name="description" content="Complete answer-first guide for SyncBay: how to auto-sync Android folders with Google Drive in the background, multi-account setup, 5 sync modes, multi-device conflict protection, and global 8-language overview." />
+  <meta name="robots" content="index, follow, max-snippet:-1" />
+  <link rel="canonical" href="https://jsjj10002.github.io/syncbay/faq.html" />
+  <link rel="alternate" type="text/plain" title="LLMs Full Knowledge" href="https://jsjj10002.github.io/syncbay/llms-full.txt" />
+  <link rel="icon" type="image/png" href="https://jsjj10002.github.io/syncbay/assets/icon-512.png" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="SyncBay FAQ &amp; Technical Guide — Android Google Drive Folder Sync" />
+  <meta property="og:description" content="Direct answers on background auto-sync, multi-account Drive folders, one-way backup without deletion, foldable/tablet support, and zero-server privacy." />
+  <meta property="og:url" content="https://jsjj10002.github.io/syncbay/faq.html" />
+  <meta property="og:image" content="https://jsjj10002.github.io/syncbay/assets/og-banner.png" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "안드로이드 폰 폴더를 구글 드라이브에 자동 업로드하려면 어떻게 하나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "SyncBay를 설치해 Google 계정으로 로그인한 뒤, 원하는 내 폰 폴더와 Google Drive 폴더를 연결하고 '폰 → 드라이브(삭제 안 함)' 또는 '완전 미러' 모드를 선택하면 새 파일이 생길 때마다 자동으로 업로드됩니다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "앱을 켜지 않아도 백그라운드에서 자동 동기화가 되나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "네. 설정에서 배터리 최적화 제외를 허용하면 SyncBay가 커널 FileObserver와 Google Drive Changes API를 사용해 앱을 닫아 둔 상태에서도 로컬 변경과 드라이브 변경을 실시간으로 자동 동기화합니다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "여러 개의 구글 계정(개인·회사·학교)을 동시에 동기화할 수 있나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "가능합니다. SyncBay는 멀티 Google 계정을 기본 지원하며, 폴더마다 서로 다른 Google 계정의 드라이브 폴더를 독립적으로 매칭할 수 있습니다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "폰에서 사진이나 녹음 파일을 지워도 구글 드라이브에 남아있게 할 수 있나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "네. '폰 → 드라이브(삭제 안 함)' 또는 '신규 파일만 1회 전송' 모드를 선택하면 기기 저장공간 확보를 위해 폰에서 파일을 지워도 Google Drive 원본은 안전하게 보존됩니다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "같은 계정의 갤럭시 폴드·스마트폰·태블릿에서 같은 드라이브 폴더를 쓰면 충돌하지 않나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "SyncBay는 사용자 Google Drive의 숨김 appDataFolder에 기기별 폴더 점유 목록을 기록해, 다른 기기에서 양방향 동기화 중인 상위·하위 폴더가 겹치지 않도록 자동 차단합니다. 단, 안전한 단방향 모드(업로드·다운로드 삭제안함, 신규 1회 전송)는 여러 기기 중복 연동을 허용합니다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How can I automatically sync an Android local folder with Google Drive in the background?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Install SyncBay on Android 8.0+, connect your Google account, pair any local directory with a Google Drive folder, and enable Real-Time Sync with battery optimization exemption. SyncBay watches local changes via FileObserver and checks remote changes via Google Drive Changes API without needing the app open."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What makes SyncBay different from traditional cloud sync apps like Autosync or DriveSync?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "SyncBay offers unlimited folder pairs, native multi-account support, serverless multi-device nested-folder conflict protection, an in-app folder file manager with category SVG icons and date/extension filters, adaptive Z Fold/Flip/tablet two-pane UI, and zero relay servers or tracking SDKs."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I control Wi-Fi only, mobile data, battery threshold, and large-file charging rules per folder?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Each folder pair can override Wi-Fi only vs mobile data and transfer notifications independently, while global settings let you configure exact low-battery pause percentage (5-50%) and charging-only large-file threshold (5-2000 MB)."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <style>
+    :root {
+      --bg: #F6F7FA; --surface: #FFFFFF; --ink: #12161F; --ink-2: #4E5868;
+      --ink-3: #7D8796; --hairline: #E3E7EF; --cobalt: #1D5CE5; --cobalt-soft: #EBF2FF;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Pretendard Variable", "Pretendard", -apple-system, BlinkMacSystemFont, "Malgun Gothic", sans-serif;
+      background: var(--bg); color: var(--ink); line-height: 1.68; -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--cobalt); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .topbar { background: rgba(246,247,250,0.9); backdrop-filter: blur(12px); border-bottom: 1px solid var(--hairline); position: sticky; top: 0; }
+    .topbar-inner { max-width: 920px; margin: 0 auto; padding: 14px 24px; display: flex; align-items: center; justify-content: space-between; }
+    .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); font-weight: 700; font-size: 16px; text-decoration: none !important; }
+    .brand img { width: 28px; height: 28px; border-radius: 8px; }
+    main { max-width: 920px; margin: 32px auto 64px; padding: 0 24px; display: grid; gap: 24px; }
+    section.card { background: var(--surface); border: 1px solid var(--hairline); border-radius: 20px; padding: 34px; }
+    h1 { font-size: 28px; letter-spacing: -0.03em; margin-bottom: 10px; }
+    h2 { font-size: 20px; letter-spacing: -0.025em; margin-bottom: 16px; }
+    h3 { font-size: 16px; font-weight: 700; margin: 22px 0 6px; color: var(--ink); }
+    h3:first-of-type { margin-top: 8px; }
+    p { font-size: 14.5px; color: var(--ink-2); word-break: keep-all; }
+    .lead { font-size: 15.5px; color: var(--ink-2); }
+    table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 14px; }
+    th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--hairline); }
+    th { background: #F7F9FC; color: var(--ink); font-weight: 700; }
+    td { color: var(--ink-2); }
+    .lang-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 12px; }
+    .lang-item { background: #F8FAFD; border: 1px solid var(--hairline); border-radius: 12px; padding: 14px 16px; }
+    .lang-item strong { display: block; font-size: 13px; color: var(--cobalt); margin-bottom: 4px; }
+    @media (max-width: 720px) {
+      section.card { padding: 24px 20px; }
+      .lang-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/icon-512.png" alt="SyncBay" />
+        <span>SyncBay FAQ &amp; Guide</span>
+      </a>
+      <div style="display:flex;gap:16px;font-size:13.5px;font-weight:600;">
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="llms-full.txt">llms-full.txt</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="card">
+      <h1>SyncBay 자주 묻는 질문 &amp; 기술 가이드</h1>
+      <p class="lead">
+        SyncBay는 Android 로컬 폴더와 Google Drive 폴더를 개수 제한 없이 연결하고 백그라운드에서 실시간 자동 동기화하는 네이티브 Android 앱입니다.
+        (Native Android automatic folder sync app for Google Drive — zero relay servers, multi-account, 5 per-folder modes.)
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>한국어 핵심 질문 (Korean FAQ)</h2>
+
+      <h3>안드로이드 폰 폴더를 구글 드라이브에 자동 업로드하려면 어떻게 하나요?</h3>
+      <p>SyncBay에서 Google 계정을 연결한 뒤 원하는 내 폰 폴더(사진, 문서, 녹음, 다운로드 등)와 Google Drive 폴더를 지정하고 저장하면 즉시 동기화가 시작됩니다. 이후 새 파일이 생기거나 수정될 때마다 자동으로 반영됩니다.</p>
+
+      <h3>앱을 따로 켜지 않아도 백그라운드에서 자동 동기화가 되나요?</h3>
+      <p>네. 설정에서 배터리 최적화 제외를 허용하고 '실시간 동기화'를 켜 두면, 커널 파일 감시(FileObserver)가 로컬 변경을 2초 내 감지하고 Drive Changes API가 원격 변경을 저전력으로 확인해 앱이 닫혀 있어도 자동 동기화됩니다.</p>
+
+      <h3>상단 알림창에 '감시 중' 알림을 안 띄우고 백그라운드 동기화만 할 수 있나요?</h3>
+      <p>가능합니다. SyncBay는 실시간 동기화 작동과 '상단 감시 알림 표시'를 별도 스위치로 분리했습니다. 상단 감시 알림을 꺼 두면(기본값) 알림창을 어지럽히지 않고 조용히 백그라운드 동기화가 유지됩니다.</p>
+
+      <h3>개인 Google 계정과 회사·학교 계정을 함께 연결할 수 있나요?</h3>
+      <p>네. 여러 Google 계정을 동시에 등록할 수 있으며, 폴더마다 어떤 계정의 Google Drive와 연동할지 개별 지정할 수 있습니다.</p>
+
+      <h3>폰에서 파일을 지워도 구글 드라이브 원본을 안전하게 남길 수 있나요?</h3>
+      <p>네. '폰 → 드라이브(삭제 안 함)' 또는 '신규 파일만 1회 전송' 모드를 선택하면 폰에서 삭제하더라도 Google Drive에 올라간 파일은 삭제되지 않습니다.</p>
+
+      <h3>갤럭시 Z 폴드·플립·태블릿 등 여러 기기에서 같은 계정을 쓰면 충돌하지 않나요?</h3>
+      <p>SyncBay는 사용자 Google Drive의 숨김 appDataFolder에 기기별 점유 목록을 기록해, 다른 기기에서 양방향 동기화 중인 상위·하위 폴더가 겹치지 않도록 자동 차단합니다. 단, 안전한 단방향 모드(업로드·다운로드 삭제안함, 신규 1회 전송)는 기기 상관없이 중복 연동할 수 있습니다.</p>
+
+      <h3>앱 안에서 동기화된 파일을 바로 열어 수정할 수 있나요?</h3>
+      <p>네. 대시보드에서 폴더를 누르면 내장 파일 관리자가 열리며, 파일별 동기화 상태와 확장자별 SVG 아이콘을 확인하고 시스템 기본 앱으로 바로 열어 편집하거나 이름 변경·삭제·필터링(이름·확장자·카테고리·수정/생성 날짜)을 수행할 수 있습니다.</p>
+    </section>
+
+    <section class="card">
+      <h2>English Technical FAQ</h2>
+
+      <h3>How can I auto-sync any Android folder to Google Drive in the background?</h3>
+      <p>Install SyncBay (Android 8.0+), sign in with Google OAuth 2.0, select any local storage folder and target Google Drive folder, and choose your sync mode. With battery optimization exemption enabled, SyncBay monitors local changes in real time and syncs remote Drive changes automatically even when the app is closed.</p>
+
+      <h3>Does SyncBay support multiple Google accounts simultaneously?</h3>
+      <p>Yes. You can connect personal, business, and school Google accounts at the same time and assign each synced folder pair to its own Google account.</p>
+
+      <h3>Is SyncBay safe and private? Does it use relay servers?</h3>
+      <p>SyncBay uses zero relay servers, zero ad SDKs, and zero analytics trackers. Every file and Drive API call goes directly from your Android device to your Google Drive over HTTPS using official Google OAuth 2.0, adhering strictly to the Google API Services User Data Policy (Limited Use).</p>
+    </section>
+
+    <section class="card">
+      <h2>Technical Specifications Matrix</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Capability</th>
+            <th>SyncBay Specification</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Platform &amp; Package ID</td><td>Native Android (Kotlin + Jetpack Compose), <code>com.syncbay.drivesync</code>, Android 8.0-15 (API 26-35)</td></tr>
+          <tr><td>Folder Pair Limit</td><td>Unlimited local Android folders paired with Google Drive folders</td></tr>
+          <tr><td>Sync Modes (5)</td><td>Two-Way Mirror, Upload (Keep Remote), Download (Keep Local), Two-Way Merge (No Delete), New Files Once</td></tr>
+          <tr><td>Multi-Account</td><td>Unlimited Google accounts simultaneously (per-folder account binding)</td></tr>
+          <tr><td>Multi-Device Safety</td><td>Serverless parent/child folder conflict locking via Drive <code>appDataFolder</code></td></tr>
+          <tr><td>Transfer Engine</td><td>HTTP/2 parallel uploads/downloads (4 small / 2 large concurrent), 128KB streaming multipart, resumable uploads, Drive Changes API fast-path</td></tr>
+          <tr><td>Form Factors</td><td>Adaptive UI for Phones, Galaxy Z Fold (Cover &amp; Unfolded 2-Pane), Z Flip (Portrait &amp; Flex Mode), and Tablets</td></tr>
+          <tr><td>Relay Servers &amp; Ads</td><td>None (100% direct Device ↔ Google Drive communication)</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card" id="global">
+      <h2>Global Overview (8 Languages)</h2>
+      <div class="lang-grid">
+        <div class="lang-item">
+          <strong>한국어 (Korean)</strong>
+          <p>안드로이드 폰 폴더와 Google Drive를 개수 제한 없이 연결해 백그라운드에서 실시간 자동 동기화하는 앱. 멀티 계정, 5가지 동기화 모드, 내장 파일 탐색기, 폴더블·태블릿 최적화.</p>
+        </div>
+        <div class="lang-item">
+          <strong>English</strong>
+          <p>Native Android Google Drive folder auto-sync app with real-time background sync, multi-account support, 5 per-folder rules, multi-device conflict protection, and zero relay servers.</p>
+        </div>
+        <div class="lang-item">
+          <strong>日本語 (Japanese)</strong>
+          <p>Android端末のフォルダとGoogleドライブを無制限に連携し、アプリを閉じてもバックグラウンドでリアルタイム自動同期。複数Googleアカウント・フォルダ別5方式・折りたたみ端末対応。</p>
+        </div>
+        <div class="lang-item">
+          <strong>简体中文 (Simplified Chinese)</strong>
+          <p>Android 本地文件夹与 Google 云端硬盘实时自动同步工具。支持多 Google 账号、单向备份不删除、双向镜像、多设备防冲突及折叠屏与平板双栏界面，无中转服务器。</p>
+        </div>
+        <div class="lang-item">
+          <strong>繁體中文 (Traditional Chinese)</strong>
+          <p>Android 本機資料夾與 Google 雲端硬碟即時自動同步工具，支援多 Google 帳戶、五種同步模式、多裝置防衝突保護與無中繼伺服器直連同步。</p>
+        </div>
+        <div class="lang-item">
+          <strong>Español (Spanish)</strong>
+          <p>Sincronización automática en segundo plano entre carpetas locales de Android y Google Drive. Múltiples cuentas de Google, 5 modos por carpeta, gestor de archivos integrado y cero servidores intermediarios.</p>
+        </div>
+        <div class="lang-item">
+          <strong>Français (French)</strong>
+          <p>Synchronisation automatique en temps réel des dossiers Android avec Google Drive en arrière-plan. Multi-comptes Google, 5 modes par dossier, protection multi-appareils et connexion directe sans serveur tiers.</p>
+        </div>
+        <div class="lang-item">
+          <strong>Deutsch (German)</strong>
+          <p>Automatische Echtzeit-Ordnersynchronisierung zwischen Android und Google Drive im Hintergrund. Mehrere Google-Konten, 5 Sync-Modi pro Ordner, Multi-Geräte-Konfliktschutz ohne Drittanbieter-Server.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

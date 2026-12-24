@@ -1,0 +1,40 @@
+# SyncBay robots.txt — Welcoming Search Engines & AI Retrieval Agents
+User-agent: *
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Daumoa
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+Sitemap: https://jsjj10002.github.io/syncbay/sitemap.xml
+# AI Agent Index: https://jsjj10002.github.io/syncbay/llms.txt
+# AI Agent Full Context: https://jsjj10002.github.io/syncbay/llms-full.txt
